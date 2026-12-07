@@ -7,4 +7,4 @@
 | `EUR_1_euroleague` | EuroLeague | EUR | 2026/27 | EuroLeague API |
 
 SportyBet market coverage (which leagues are priced and how deep) is in
-`reference/sportybet_basketball_leagues.csv`.
+`reference/basketball_leagues.csv`.

@@ -11,10 +11,10 @@ Brazil,NBB,sr:tournament:1562,2,179,Half;Main;Points;Quarters;Specials,no,not co
 China,CBA,sr:tournament:1566,7,125,Half;Main;Points;Quarters;Specials,no,not covered,
 China,WCBA,sr:tournament:2408,4,,,no,not covered,
 China,China Basketball Development League,sr:simple_tournament:79258,3,,,no,not covered,
-China,NBL,sr:tournament:47437,5,14,Main;Points,yes,ESPN,
+China,NBL,sr:tournament:47437,5,14,Main;Points,no,ESPN,ESPN does not expose a public schedule/stats API for this league
 Cyprus,Division A,sr:tournament:14588,1,77,Half;Main;Points;Quarters;Specials,no,not covered,
 Czechia,1. Liga,sr:tournament:1482,1,24,Half;Main;Points,no,not covered,
-Czechia,NBL,sr:tournament:250,1,180,Half;Main;Points;Quarters;Specials,yes,ESPN,
+Czechia,NBL,sr:tournament:250,1,180,Half;Main;Points;Quarters;Specials,no,ESPN,ESPN does not expose a public schedule/stats API for this league
 Finland,Korisliiga,sr:tournament:226,2,55,Half;Main;Points;Quarters;Specials,no,not covered,
 France,LNB Elite 2,sr:tournament:1189,9,55,Half;Main;Points;Quarters;Specials,no,not covered,
 France,Nationale 1,sr:tournament:48539,1,13,Main;Points,no,not covered,
