@@ -1,0 +1,103 @@
+gw,date,time_utc,season,comp,game_id,home_id,home,home_abbr,away_id,away,away_abbr,venue,source,updated_at
+8,2026-12-08,00:00,2026/27,ncaa,401921882,2294,Iowa Hawkeyes,IOWA,84,Indiana Hoosiers,IU,Carver-Hawkeye Arena,espn,2026-12-07T13:17:18Z
+8,2026-12-08,01:00,2026/27,ncaa,401918458,145,Ole Miss Rebels,MISS,2729,William & Mary Tribe,W&M,The Sandy and John Black Pavilion at Ole Miss,espn,2026-12-07T13:17:18Z
+8,2026-12-08,23:30,2026/27,ncaa,401906764,248,Houston Cougars,HOU,333,Alabama Crimson Tide,ALA,Madison Square Garden,espn,2026-12-07T13:17:18Z
+8,2026-12-08,23:30,2026/27,ncaa,401920684,2599,St. John's Red Storm,SJU,2681,Wagner Seahawks,WAG,Carnesecca Arena,espn,2026-12-07T13:17:18Z
+8,2026-12-09,00:00,2026/27,ncaa,401920431,258,Virginia Cavaliers,UVA,2065,Bethune-Cookman Wildcats,BCU,John Paul Jones Arena,espn,2026-12-07T13:17:18Z
+8,2026-12-09,00:00,2026/27,ncaa,401920688,41,UConn Huskies,CONN,2400,Mississippi Valley State Delta Devils,MVSU,M&T Bank Center at Gampel Pavilion,espn,2026-12-07T13:17:18Z
+8,2026-12-09,00:00,2026/27,ncaa,401921883,135,Minnesota Golden Gophers,MINN,356,Illinois Fighting Illini,ILL,The Barn by Blue Cross and Blue Shield of Minnesota,espn,2026-12-07T13:17:18Z
+8,2026-12-09,00:30,2026/27,ncaa,401921135,2641,Texas Tech Red Raiders,TTU,2437,Omaha Mavericks,OMA,United Supermarkets Arena,espn,2026-12-07T13:17:18Z
+8,2026-12-09,01:00,2026/27,ncaa,401906871,251,Texas Longhorns,TEX,2296,Jackson State Tigers,JKST,Moody Center,espn,2026-12-07T13:17:18Z
+8,2026-12-09,01:00,2026/27,ncaa,401921884,213,Penn State Nittany Lions,PSU,158,Nebraska Cornhuskers,NEB,Bryce Jordan Center,espn,2026-12-07T13:17:18Z
+8,2026-12-09,02:00,2026/27,ncaa,401906786,150,Duke Blue Devils,DUKE,61,Georgia Bulldogs,UGA,Madison Square Garden,espn,2026-12-07T13:17:18Z
+8,2026-12-09,02:30,2026/27,ncaa,401917563,301,San Diego Toreros,USD,30,USC Trojans,USC,Jenny Craig Pavilion,espn,2026-12-07T13:17:18Z
+8,2026-12-09,23:00,2026/27,ncaa,401909712,221,Pittsburgh Panthers,PITT,277,West Virginia Mountaineers,WVU,PPG Paints Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-10,01:30,2026/27,ncaa,401921886,120,Maryland Terrapins,MD,127,Michigan State Spartans,MSU,XFINITY Center,espn,2026-12-07T13:17:18Z
+9,2026-12-10,03:00,2026/27,ncaa,401921743,252,BYU Cougars,BYU,328,Utah State Aggies,USU,Marriott Center,espn,2026-12-07T13:17:18Z
+9,2026-12-10,19:00,2026/27,ncaa,401917565,2501,Portland Pilots,PORT,2320,Lamar Cardinals,LAM,Chiles Center,espn,2026-12-07T13:17:18Z
+9,2026-12-10,23:00,2026/27,ncaa,401926205,2678,VMI Keydets,VMI,495,Bluefield Ramblin' Rams,BLU,Cameron Hall,espn,2026-12-07T13:17:18Z
+9,2026-12-11,00:00,2026/27,ncaa,401909778,2294,Iowa Hawkeyes,IOWA,66,Iowa State Cyclones,ISU,Carver-Hawkeye Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-11,00:00,2026/27,ncaa,401911206,2230,Fordham Rams,FOR,2803,Bryant Bulldogs,BRY,Rose Hill Gym,espn,2026-12-07T13:17:18Z
+9,2026-12-11,00:00,2026/27,ncaa,401918459,48,Delaware Blue Hens,DEL,2729,William & Mary Tribe,W&M,Bob Carpenter Center,espn,2026-12-07T13:17:18Z
+9,2026-12-11,00:00,2026/27,ncaa,401920385,259,Virginia Tech Hokies,VT,2379,Maryland Eastern Shore Hawks,UMES,Cassell Coliseum,espn,2026-12-07T13:17:18Z
+9,2026-12-11,00:00,2026/27,ncaa,401920697,2771,Merrimack Warriors,MRMK,261,Vermont Catamounts,UVM,Lawler Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-11,00:00,2026/27,ncaa,401920926,2154,Coppin State Eagles,COPP,116,Mount St. Mary's Mountaineers,MSM,Physical Education Complex,espn,2026-12-07T13:17:18Z
+9,2026-12-11,00:00,2026/27,ncaa,401921110,91,Bellarmine Knights,BELL,2589,Spalding Pelicans,SPLD,Knights Hall,espn,2026-12-07T13:17:18Z
+9,2026-12-11,00:00,2026/27,ncaa,401924269,2287,Illinois State Redbirds,ILST,299,Long Beach State Beach,LBSU,CEFCU Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-11,00:30,2026/27,ncaa,401925034,2377,McNeese Cowboys,MCN,2572,Southern Miss Golden Eagles,USM,Townsley Law Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-11,01:00,2026/27,ncaa,401911341,2046,Austin Peay Governors,APSU,2005,Air Force Falcons,AF,F&M Bank Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-11,01:00,2026/27,ncaa,401920852,2900,St. Thomas Tommies,STMN,2427,UNC Asheville Bulldogs,UNCA,Lee & Penny Anderson Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-11,01:00,2026/27,ncaa,401921100,242,Rice Owls,RICE,2447,Nicholls Colonels,NICH,Tudor Fieldhouse,espn,2026-12-07T13:17:18Z
+9,2026-12-11,01:00,2026/27,ncaa,401927394,47,Howard Bison,HOW,2350,Loyola Chicago Ramblers,LUC,Burr Gymnasium,espn,2026-12-07T13:17:18Z
+9,2026-12-11,01:00,2026/27,ncaa,401927868,2464,Northern Arizona Lumberjacks,NAU,131646,Nelson American Indian Warriors,NAIC,Rolle Activity Center,espn,2026-12-07T13:17:18Z
+9,2026-12-11,02:00,2026/27,ncaa,401920161,304,Idaho State Bengals,IDST,2239,Cal State Fullerton Titans,CSUF,Reed Gym,espn,2026-12-07T13:17:18Z
+9,2026-12-11,02:00,2026/27,ncaa,401925944,3101,Utah Tech Trailblazers,UTU,130183,Justice Lions,JUS,Burns Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-11,03:00,2026/27,ncaa,401918060,25,California Golden Bears,CAL,2545,SE Louisiana Lions,SELA,Haas Pavilion,espn,2026-12-07T13:17:18Z
+9,2026-12-12,01:00,2026/27,ncaa,401906856,2509,Purdue Boilermakers,PUR,2633,Tennessee Volunteers,TENN,Mackey Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-12,17:00,2026/27,ncaa,401916293,84,Indiana Hoosiers,IU,2116,UCF Knights,UCF,Simon Skjodt Assembly Hall,espn,2026-12-07T13:17:18Z
+9,2026-12-12,17:00,2026/27,ncaa,401920313,57,Florida Gators,FLA,59,Georgia Tech Yellow Jackets,GT,Kia Center,espn,2026-12-07T13:17:18Z
+9,2026-12-12,19:00,2026/27,ncaa,401917908,238,Vanderbilt Commodores,VAN,2698,West Georgia Wolves,WGA,Memorial Gymnasium (TN),espn,2026-12-07T13:17:18Z
+9,2026-12-12,19:00,2026/27,ncaa,401917986,145,Ole Miss Rebels,MISS,2433,UL Monroe Warhawks,ULM,Landers Center,espn,2026-12-07T13:17:18Z
+9,2026-12-12,19:00,2026/27,ncaa,401921888,356,Illinois Fighting Illini,ILL,213,Penn State Nittany Lions,PSU,State Farm Center,espn,2026-12-07T13:17:18Z
+9,2026-12-12,19:00,2026/27,ncaa,401924813,127,Michigan State Spartans,MSU,2771,Merrimack Warriors,MRMK,Breslin Center,espn,2026-12-07T13:17:18Z
+9,2026-12-12,19:30,2026/27,ncaa,401909746,12,Arizona Wildcats,ARIZ,2635,Tennessee Tech Golden Eagles,TNTC,McKale Center at ALKEME Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-12,20:30,2026/27,ncaa,401906765,333,Alabama Crimson Tide,ALA,2599,St. John's Red Storm,SJU,Legacy Arena at BJCC,espn,2026-12-07T13:17:18Z
+9,2026-12-12,21:00,2026/27,ncaa,401918952,96,Kentucky Wildcats,UK,97,Louisville Cardinals,LOU,Rupp Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-12,21:30,2026/27,ncaa,401920162,252,BYU Cougars,BYU,2239,Cal State Fullerton Titans,CSUF,Marriott Center,espn,2026-12-07T13:17:18Z
+9,2026-12-12,22:30,2026/27,ncaa,401906872,251,Texas Longhorns,TEX,2390,Miami Hurricanes,MIA,Toyota Center (Houston),espn,2026-12-07T13:17:18Z
+9,2026-12-13,00:00,2026/27,ncaa,401921690,158,Nebraska Cornhuskers,NEB,142,Missouri Tigers,MIZ,T-Mobile Center,espn,2026-12-07T13:17:18Z
+9,2026-12-13,01:00,2026/27,ncaa,401909792,41,UConn Huskies,CONN,2305,Kansas Jayhawks,KU,M&T Bank Center at Gampel Pavilion,espn,2026-12-07T13:17:18Z
+9,2026-12-13,17:00,2026/27,ncaa,401920432,258,Virginia Cavaliers,UVA,2717,Western Carolina Catamounts,WCU,John Paul Jones Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-13,19:00,2026/27,ncaa,401921136,2641,Texas Tech Red Raiders,TTU,30,USC Trojans,USC,Ariat Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-13,20:30,2026/27,ncaa,401921705,248,Houston Cougars,HOU,99,LSU Tigers,LSU,Toyota Center (Houston),espn,2026-12-07T13:17:18Z
+9,2026-12-14,01:00,2026/27,ncaa,401921890,264,Washington Huskies,WASH,26,UCLA Bruins,UCLA,Alaska Airlines Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-14,16:00,2026/27,ncaa,401922235,2529,Sacred Heart Pioneers,SHU,2511,Queens University Royals,QUC,William H. Pitt Center,espn,2026-12-07T13:17:18Z
+9,2026-12-14,17:00,2026/27,ncaa,401919833,2385,Mercyhurst Lakers,MERC,111943,Mount Aloysius Mounties,MTAL,Mercyhurst Athletic Center,espn,2026-12-07T13:17:18Z
+9,2026-12-14,17:00,2026/27,ncaa,401927869,2464,Northern Arizona Lumberjacks,NAU,130183,Justice Lions,JUS,Rolle Activity Center,espn,2026-12-07T13:17:18Z
+9,2026-12-15,00:00,2026/27,ncaa,401921750,2132,Cincinnati Bearcats,CIN,56,Stetson Hatters,STET,Fifth Third Arena (OH),espn,2026-12-07T13:17:18Z
+9,2026-12-15,00:00,2026/27,ncaa,401926737,2630,UT Martin Skyhawks,UTM,2466,Northwestern State Demons,NWST,Kathleen and Tom Elam Center,espn,2026-12-07T13:17:18Z
+9,2026-12-15,00:00,2026/27,ncaa,401926860,47,Howard Bison,HOW,119,Towson Tigers,TOW,Burr Gymnasium,espn,2026-12-07T13:17:18Z
+9,2026-12-15,00:30,2026/27,ncaa,401919036,2724,Wichita State Shockers,WICH,2096,Cameron Aggies,CAMR,Charles Koch Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-15,00:30,2026/27,ncaa,401920764,2057,Belmont Bruins,BEL,232,Charleston Cougars,COFC,Curb Event Center Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-15,01:00,2026/27,ncaa,401929435,2571,South Dakota State Jackrabbits,SDST,63,Buena Vista Beavers,BVU,First Bank & Trust Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-15,01:00,2026/27,ncaa,401929443,2572,Southern Miss Golden Eagles,USM,2657,Tuskegee Golden Tigers,TUSK,Reed Green Coliseum,espn,2026-12-07T13:17:18Z
+9,2026-12-15,01:30,2026/27,ncaa,401924924,2751,Wyoming Cowboys,WYO,2737,Winthrop Eagles,WIN,Arena-Auditorium,espn,2026-12-07T13:17:18Z
+9,2026-12-15,02:00,2026/27,ncaa,401911527,302,UC Davis Aggies,UCD,2856,California Baptist Lancers,CBU,University Credit Union Center,espn,2026-12-07T13:17:18Z
+9,2026-12-15,02:00,2026/27,ncaa,401917573,2377,McNeese Cowboys,MCN,2541,Santa Clara Broncos,SCU,Lee's Family Forum,espn,2026-12-07T13:17:18Z
+9,2026-12-15,02:00,2026/27,ncaa,401925945,3101,Utah Tech Trailblazers,UTU,2172,Denver Pioneers,DEN,Burns Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-15,03:00,2026/27,ncaa,401921730,24,Stanford Cardinal,STAN,2458,Northern Colorado Bears,UNCO,Maples Pavilion,espn,2026-12-07T13:17:18Z
+9,2026-12-15,03:00,2026/27,ncaa,401921737,204,Oregon State Beavers,ORST,9,Arizona State Sun Devils,ASU,Gill Coliseum,espn,2026-12-07T13:17:18Z
+9,2026-12-16,00:00,2026/27,ncaa,401909570,150,Duke Blue Devils,DUKE,2097,Campbell Fighting Camels,CAM,Cameron Indoor Stadium,espn,2026-12-07T13:17:18Z
+9,2026-12-16,00:00,2026/27,ncaa,401909713,221,Pittsburgh Panthers,PITT,2182,Drexel Dragons,DREX,Petersen Events Center,espn,2026-12-07T13:17:18Z
+9,2026-12-16,00:00,2026/27,ncaa,401920689,41,UConn Huskies,CONN,2169,Delaware State Hornets,DSU,PeoplesBank Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-16,00:00,2026/27,ncaa,401920754,145,Ole Miss Rebels,MISS,2754,Youngstown State Penguins,YSU,The Sandy and John Black Pavilion at Ole Miss,espn,2026-12-07T13:17:18Z
+9,2026-12-16,00:30,2026/27,ncaa,401921137,2641,Texas Tech Red Raiders,TTU,2916,Incarnate Word Cardinals,UIW,United Supermarkets Arena,espn,2026-12-07T13:17:18Z
+9,2026-12-16,02:00,2026/27,ncaa,401921744,252,BYU Cougars,BYU,2692,Weber State Wildcats,WEB,Marriott Center,espn,2026-12-07T13:17:18Z
+10,2026-12-17,00:00,2026/27,ncaa,401906766,58,South Florida Bulls,USF,333,Alabama Crimson Tide,ALA,Yuengling Center,espn,2026-12-07T13:17:18Z
+10,2026-12-17,00:00,2026/27,ncaa,401921725,2390,Miami Hurricanes,MIA,2016,Alcorn State Braves,ALCN,Watsco Center,espn,2026-12-07T13:17:18Z
+10,2026-12-17,01:00,2026/27,ncaa,401906857,2633,Tennessee Volunteers,TENN,2413,Morehead State Eagles,MORE,Food City Center,espn,2026-12-07T13:17:18Z
+10,2026-12-17,02:00,2026/27,ncaa,401906873,251,Texas Longhorns,TEX,235,Memphis Tigers,MEM,Moody Center,espn,2026-12-07T13:17:18Z
+10,2026-12-17,02:00,2026/27,ncaa,401918953,97,Louisville Cardinals,LOU,112358,Long Island University Sharks,LIU,KFC Yum! Center,espn,2026-12-07T13:17:18Z
+10,2026-12-18,00:00,2026/27,ncaa,401920927,158,Nebraska Cornhuskers,NEB,116,Mount St. Mary's Mountaineers,MSM,Pinnacle Bank Arena,espn,2026-12-07T13:17:18Z
+10,2026-12-18,01:00,2026/27,ncaa,401909691,150,Duke Blue Devils,DUKE,2755,Grambling Tigers,GRAM,Cameron Indoor Stadium,espn,2026-12-07T13:17:18Z
+10,2026-12-18,22:00,2026/27,ncaa,401921828,238,Vanderbilt Commodores,VAN,88,Southern Indiana Screaming Eagles,USI,Memorial Gymnasium (TN),espn,2026-12-07T13:17:18Z
+10,2026-12-18,23:00,2026/27,ncaa,401911353,57,Florida Gators,FLA,2253,Grand Canyon Lopes,GCU,VyStar Veterans Memorial Arena,espn,2026-12-07T13:17:18Z
+10,2026-12-18,23:00,2026/27,ncaa,401916294,84,Indiana Hoosiers,IU,142,Missouri Tigers,MIZ,Simon Skjodt Assembly Hall,espn,2026-12-07T13:17:18Z
+10,2026-12-19,00:00,2026/27,ncaa,401909714,221,Pittsburgh Panthers,PITT,2247,Georgia State Panthers,GAST,Petersen Events Center,espn,2026-12-07T13:17:18Z
+10,2026-12-19,01:00,2026/27,ncaa,401920419,99,LSU Tigers,LSU,2272,High Point Panthers,HPU,Pete Maravich Assembly Center,espn,2026-12-07T13:17:18Z
+10,2026-12-19,17:00,2026/27,ncaa,401909793,194,Ohio State Buckeyes,OSU,2305,Kansas Jayhawks,KU,Madison Square Garden,espn,2026-12-07T13:17:18Z
+10,2026-12-19,18:30,2026/27,ncaa,401918954,97,Louisville Cardinals,LOU,2199,Eastern Michigan Eagles,EMU,KFC Yum! Center,espn,2026-12-07T13:17:18Z
+10,2026-12-19,21:30,2026/27,ncaa,401920883,30,USC Trojans,USC,294,Jacksonville Dolphins,JAX,Galen Center,espn,2026-12-07T13:17:18Z
+10,2026-12-19,21:30,2026/27,ncaa,401924862,26,UCLA Bruins,UCLA,2514,Quinnipiac Bobcats,QUIN,Pauley Pavilion,espn,2026-12-07T13:17:18Z
+10,2026-12-19,22:00,2026/27,ncaa,401921675,127,Michigan State Spartans,MSU,2250,Gonzaga Bulldogs,GONZ,Acrisure Arena,espn,2026-12-07T13:17:18Z
+10,2026-12-19,23:30,2026/27,ncaa,401909747,12,Arizona Wildcats,ARIZ,8,Arkansas Razorbacks,ARK,Mortgage Matchup Center,espn,2026-12-07T13:17:18Z
+10,2026-12-20,00:00,2026/27,ncaa,401918964,145,Ole Miss Rebels,MISS,152,NC State Wolfpack,NCSU,Mississippi Coliseum,espn,2026-12-07T13:17:18Z
+10,2026-12-20,01:30,2026/27,ncaa,401920466,2599,St. John's Red Storm,SJU,305,DePaul Blue Demons,DEP,Madison Square Garden,espn,2026-12-07T13:17:18Z
+10,2026-12-20,03:00,2026/27,ncaa,401921677,21,San Diego State Aztecs,SDSU,252,BYU Cougars,BYU,Acrisure Arena,espn,2026-12-07T13:17:18Z
+10,2026-12-20,18:00,2026/27,ncaa,401909703,52,Florida State Seminoles,FSU,248,Houston Cougars,HOU,VyStar Veterans Memorial Arena,espn,2026-12-07T13:17:18Z
+10,2026-12-20,20:00,2026/27,ncaa,401920433,258,Virginia Cavaliers,UVA,41,UConn Huskies,CONN,Madison Square Garden,espn,2026-12-07T13:17:18Z
+10,2026-12-20,21:00,2026/27,ncaa,401906858,2633,Tennessee Volunteers,TENN,2368,Marist Red Foxes,MRST,Food City Center,espn,2026-12-07T13:17:18Z
+10,2026-12-20,21:00,2026/27,ncaa,401919766,158,Nebraska Cornhuskers,NEB,161,Fairleigh Dickinson Knights,FDU,Pinnacle Bank Arena,espn,2026-12-07T13:17:18Z
+10,2026-12-21,00:30,2026/27,ncaa,401913533,142,Missouri Tigers,MIZ,356,Illinois Fighting Illini,ILL,Enterprise Center,espn,2026-12-07T13:17:18Z
+10,2026-12-21,18:00,2026/27,ncaa,401921726,2390,Miami Hurricanes,MIA,2908,South Carolina Upstate Spartans,UPST,Watsco Center,espn,2026-12-07T13:17:18Z
+10,2026-12-21,22:00,2026/27,ncaa,401921829,238,Vanderbilt Commodores,VAN,270,Milwaukee Panthers,MILW,Memorial Gymnasium (TN),espn,2026-12-07T13:17:18Z

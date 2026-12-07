@@ -1,0 +1,90 @@
+gw,date,time_utc,season,comp,game_id,home_id,home,home_abbr,away_id,away,away_abbr,venue,source,updated_at
+10,2026-12-08,00:00,2026/27,nba,401937103,11,Indiana Pacers,IND,14,Miami Heat,MIA,Gainbridge Fieldhouse,espn,2026-12-07T13:17:18Z
+10,2026-12-08,00:30,2026/27,nba,401937104,28,Toronto Raptors,TOR,30,Charlotte Hornets,CHA,Scotiabank Arena,espn,2026-12-07T13:17:18Z
+10,2026-12-08,01:00,2026/27,nba,401937105,4,Chicago Bulls,CHI,17,Brooklyn Nets,BKN,United Center,espn,2026-12-07T13:17:18Z
+10,2026-12-08,01:00,2026/27,nba,401937106,3,New Orleans Pelicans,NO,9,Golden State Warriors,GS,Smoothie King Center,espn,2026-12-07T13:17:18Z
+11,2026-12-09,00:00,2026/27,nba,401937079,1,Atlanta Hawks,ATL,2,Boston Celtics,BOS,State Farm Arena,espn,2026-12-07T13:17:18Z
+11,2026-12-09,02:30,2026/27,nba,401937080,29,Memphis Grizzlies,MEM,24,San Antonio Spurs,SA,FedExForum,espn,2026-12-07T13:17:18Z
+11,2026-12-11,00:00,2026/27,nba,401937107,30,Charlotte Hornets,CHA,18,New York Knicks,NY,Spectrum Center,espn,2026-12-07T13:17:18Z
+11,2026-12-11,00:00,2026/27,nba,401937108,19,Orlando Magic,ORL,4,Chicago Bulls,CHI,Kia Center,espn,2026-12-07T13:17:18Z
+11,2026-12-11,00:00,2026/27,nba,401937109,27,Washington Wizards,WSH,11,Indiana Pacers,IND,Capital One Arena,espn,2026-12-07T13:17:18Z
+11,2026-12-11,00:00,2026/27,nba,401938680,20,Philadelphia 76ers,PHI,8,Detroit Pistons,DET,Xfinity Mobile Arena,espn,2026-12-07T13:17:18Z
+11,2026-12-11,00:30,2026/27,nba,401937110,17,Brooklyn Nets,BKN,3,New Orleans Pelicans,NO,Barclays Center,espn,2026-12-07T13:17:18Z
+11,2026-12-11,00:30,2026/27,nba,401937111,14,Miami Heat,MIA,5,Cleveland Cavaliers,CLE,Kaseya Center,espn,2026-12-07T13:17:18Z
+11,2026-12-11,01:00,2026/27,nba,401937112,15,Milwaukee Bucks,MIL,28,Toronto Raptors,TOR,Fiserv Forum,espn,2026-12-07T13:17:18Z
+11,2026-12-11,01:00,2026/27,nba,401938765,6,Dallas Mavericks,DAL,22,Portland Trail Blazers,POR,American Airlines Center,espn,2026-12-07T13:17:18Z
+11,2026-12-11,02:00,2026/27,nba,401937113,21,Phoenix Suns,PHX,25,Oklahoma City Thunder,OKC,Mortgage Matchup Center,espn,2026-12-07T13:17:18Z
+11,2026-12-11,03:00,2026/27,nba,401937114,9,Golden State Warriors,GS,7,Denver Nuggets,DEN,Chase Center,espn,2026-12-07T13:17:18Z
+11,2026-12-11,03:00,2026/27,nba,401937115,13,Los Angeles Lakers,LAL,26,Utah Jazz,UTAH,crypto.com Arena,espn,2026-12-07T13:17:18Z
+11,2026-12-11,03:00,2026/27,nba,401937116,23,Sacramento Kings,SAC,16,Minnesota Timberwolves,MIN,Golden 1 Center,espn,2026-12-07T13:17:18Z
+11,2026-12-11,03:30,2026/27,nba,401937117,12,LA Clippers,LAC,10,Houston Rockets,HOU,Intuit Dome,espn,2026-12-07T13:17:18Z
+11,2026-12-12,01:00,2026/27,nba,401909456,-1,TBD,TBD,-2,TBD,TBD,Hinkle Fieldhouse,espn,2026-12-07T13:17:18Z
+11,2026-12-12,22:00,2026/27,nba,401910090,29,Memphis Grizzlies,MEM,15,Milwaukee Bucks,MIL,FedExForum,espn,2026-12-07T13:17:18Z
+11,2026-12-13,00:00,2026/27,nba,401910091,27,Washington Wizards,WSH,30,Charlotte Hornets,CHA,Capital One Arena,espn,2026-12-07T13:17:18Z
+11,2026-12-13,00:30,2026/27,nba,401910092,20,Philadelphia 76ers,PHI,19,Orlando Magic,ORL,Xfinity Mobile Arena,espn,2026-12-07T13:17:18Z
+11,2026-12-13,01:00,2026/27,nba,401910093,5,Cleveland Cavaliers,CLE,9,Golden State Warriors,GS,Rocket Arena,espn,2026-12-07T13:17:18Z
+11,2026-12-13,01:30,2026/27,nba,401910094,14,Miami Heat,MIA,18,New York Knicks,NY,Kaseya Center,espn,2026-12-07T13:17:18Z
+11,2026-12-13,02:00,2026/27,nba,401910095,21,Phoenix Suns,PHX,16,Minnesota Timberwolves,MIN,Mortgage Matchup Center,espn,2026-12-07T13:17:18Z
+11,2026-12-13,02:30,2026/27,nba,401910096,26,Utah Jazz,UTAH,7,Denver Nuggets,DEN,Delta Center,espn,2026-12-07T13:17:18Z
+11,2026-12-13,03:00,2026/27,nba,401910097,22,Portland Trail Blazers,POR,1,Atlanta Hawks,ATL,Moda Center,espn,2026-12-07T13:17:18Z
+11,2026-12-13,20:00,2026/27,nba,401910098,17,Brooklyn Nets,BKN,2,Boston Celtics,BOS,Barclays Center,espn,2026-12-07T13:17:18Z
+11,2026-12-13,20:30,2026/27,nba,401910099,25,Oklahoma City Thunder,OKC,28,Toronto Raptors,TOR,Paycom Center,espn,2026-12-07T13:17:18Z
+11,2026-12-13,22:00,2026/27,nba,401910100,11,Indiana Pacers,IND,8,Detroit Pistons,DET,Gainbridge Fieldhouse,espn,2026-12-07T13:17:18Z
+11,2026-12-13,23:00,2026/27,nba,401910101,4,Chicago Bulls,CHI,10,Houston Rockets,HOU,United Center,espn,2026-12-07T13:17:18Z
+11,2026-12-14,00:00,2026/27,nba,401910102,24,San Antonio Spurs,SA,12,LA Clippers,LAC,Frost Bank Center,espn,2026-12-07T13:17:18Z
+11,2026-12-14,02:00,2026/27,nba,401910103,23,Sacramento Kings,SAC,3,New Orleans Pelicans,NO,Golden 1 Center,espn,2026-12-07T13:17:18Z
+11,2026-12-15,00:00,2026/27,nba,401910104,30,Charlotte Hornets,CHA,28,Toronto Raptors,TOR,Spectrum Center,espn,2026-12-07T13:17:18Z
+11,2026-12-15,00:00,2026/27,nba,401910105,8,Detroit Pistons,DET,17,Brooklyn Nets,BKN,Little Caesars Arena,espn,2026-12-07T13:17:18Z
+11,2026-12-15,00:00,2026/27,nba,401910106,19,Orlando Magic,ORL,20,Philadelphia 76ers,PHI,Kia Center,espn,2026-12-07T13:17:18Z
+11,2026-12-15,00:30,2026/27,nba,401910107,2,Boston Celtics,BOS,27,Washington Wizards,WSH,TD Garden,espn,2026-12-07T13:17:18Z
+11,2026-12-15,01:00,2026/27,nba,401910108,4,Chicago Bulls,CHI,14,Miami Heat,MIA,United Center,espn,2026-12-07T13:17:18Z
+11,2026-12-15,01:00,2026/27,nba,401910109,6,Dallas Mavericks,DAL,15,Milwaukee Bucks,MIL,American Airlines Center,espn,2026-12-07T13:17:18Z
+11,2026-12-15,01:00,2026/27,nba,401910110,29,Memphis Grizzlies,MEM,9,Golden State Warriors,GS,FedExForum,espn,2026-12-07T13:17:18Z
+11,2026-12-15,01:30,2026/27,nba,401910111,10,Houston Rockets,HOU,18,New York Knicks,NY,Toyota Center (Houston),espn,2026-12-07T13:17:18Z
+11,2026-12-15,02:00,2026/27,nba,401910112,21,Phoenix Suns,PHX,1,Atlanta Hawks,ATL,Mortgage Matchup Center,espn,2026-12-07T13:17:18Z
+11,2026-12-15,02:00,2026/27,nba,401910113,26,Utah Jazz,UTAH,16,Minnesota Timberwolves,MIN,Delta Center,espn,2026-12-07T13:17:18Z
+11,2026-12-15,03:00,2026/27,nba,401910114,13,Los Angeles Lakers,LAL,3,New Orleans Pelicans,NO,crypto.com Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-16,01:00,2026/27,nba,401910115,5,Cleveland Cavaliers,CLE,24,San Antonio Spurs,SA,Rocket Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-16,04:00,2026/27,nba,401910116,22,Portland Trail Blazers,POR,7,Denver Nuggets,DEN,Moda Center,espn,2026-12-07T13:17:18Z
+12,2026-12-17,00:00,2026/27,nba,401910117,2,Boston Celtics,BOS,27,Washington Wizards,WSH,TD Garden,espn,2026-12-07T13:17:18Z
+12,2026-12-17,00:00,2026/27,nba,401910118,30,Charlotte Hornets,CHA,12,LA Clippers,LAC,Spectrum Center,espn,2026-12-07T13:17:18Z
+12,2026-12-17,00:00,2026/27,nba,401910119,8,Detroit Pistons,DET,21,Phoenix Suns,PHX,Little Caesars Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-17,00:00,2026/27,nba,401910120,11,Indiana Pacers,IND,9,Golden State Warriors,GS,Gainbridge Fieldhouse,espn,2026-12-07T13:17:18Z
+12,2026-12-17,00:00,2026/27,nba,401910121,19,Orlando Magic,ORL,5,Cleveland Cavaliers,CLE,Kia Center,espn,2026-12-07T13:17:18Z
+12,2026-12-17,00:30,2026/27,nba,401910122,17,Brooklyn Nets,BKN,6,Dallas Mavericks,DAL,Barclays Center,espn,2026-12-07T13:17:18Z
+12,2026-12-17,00:30,2026/27,nba,401910123,28,Toronto Raptors,TOR,24,San Antonio Spurs,SA,Scotiabank Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-17,01:00,2026/27,nba,401910124,4,Chicago Bulls,CHI,26,Utah Jazz,UTAH,United Center,espn,2026-12-07T13:17:18Z
+12,2026-12-17,01:00,2026/27,nba,401910125,29,Memphis Grizzlies,MEM,14,Miami Heat,MIA,FedExForum,espn,2026-12-07T13:17:18Z
+12,2026-12-17,01:00,2026/27,nba,401910126,3,New Orleans Pelicans,NO,18,New York Knicks,NY,Smoothie King Center,espn,2026-12-07T13:17:18Z
+12,2026-12-17,01:00,2026/27,nba,401910127,25,Oklahoma City Thunder,OKC,23,Sacramento Kings,SAC,Paycom Center,espn,2026-12-07T13:17:18Z
+12,2026-12-17,01:30,2026/27,nba,401910128,10,Houston Rockets,HOU,15,Milwaukee Bucks,MIL,Toyota Center (Houston),espn,2026-12-07T13:17:18Z
+12,2026-12-17,02:30,2026/27,nba,401910129,16,Minnesota Timberwolves,MIN,13,Los Angeles Lakers,LAL,Target Center,espn,2026-12-07T13:17:18Z
+12,2026-12-18,00:00,2026/27,nba,401910130,11,Indiana Pacers,IND,22,Portland Trail Blazers,POR,Gainbridge Fieldhouse,espn,2026-12-07T13:17:18Z
+12,2026-12-18,00:00,2026/27,nba,401910131,20,Philadelphia 76ers,PHI,6,Dallas Mavericks,DAL,Xfinity Mobile Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-18,02:00,2026/27,nba,401910132,7,Denver Nuggets,DEN,1,Atlanta Hawks,ATL,Ball Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-19,00:00,2026/27,nba,401910133,30,Charlotte Hornets,CHA,25,Oklahoma City Thunder,OKC,Spectrum Center,espn,2026-12-07T13:17:18Z
+12,2026-12-19,00:00,2026/27,nba,401910134,14,Miami Heat,MIA,12,LA Clippers,LAC,Kaseya Center,espn,2026-12-07T13:17:18Z
+12,2026-12-19,00:00,2026/27,nba,401910135,27,Washington Wizards,WSH,18,New York Knicks,NY,Capital One Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-19,00:30,2026/27,nba,401910136,2,Boston Celtics,BOS,26,Utah Jazz,UTAH,TD Garden,espn,2026-12-07T13:17:18Z
+12,2026-12-19,00:30,2026/27,nba,401910137,17,Brooklyn Nets,BKN,19,Orlando Magic,ORL,Barclays Center,espn,2026-12-07T13:17:18Z
+12,2026-12-19,00:30,2026/27,nba,401910138,8,Detroit Pistons,DET,5,Cleveland Cavaliers,CLE,Little Caesars Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-19,00:30,2026/27,nba,401910139,28,Toronto Raptors,TOR,9,Golden State Warriors,GS,Scotiabank Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-19,01:00,2026/27,nba,401910140,29,Memphis Grizzlies,MEM,10,Houston Rockets,HOU,FedExForum,espn,2026-12-07T13:17:18Z
+12,2026-12-19,01:00,2026/27,nba,401910141,15,Milwaukee Bucks,MIL,21,Phoenix Suns,PHX,Fiserv Forum,espn,2026-12-07T13:17:18Z
+12,2026-12-19,01:00,2026/27,nba,401910142,16,Minnesota Timberwolves,MIN,13,Los Angeles Lakers,LAL,Target Center,espn,2026-12-07T13:17:18Z
+12,2026-12-19,01:00,2026/27,nba,401910143,3,New Orleans Pelicans,NO,23,Sacramento Kings,SAC,Smoothie King Center,espn,2026-12-07T13:17:18Z
+12,2026-12-19,01:00,2026/27,nba,401910144,24,San Antonio Spurs,SA,4,Chicago Bulls,CHI,Frost Bank Center,espn,2026-12-07T13:17:18Z
+12,2026-12-19,23:00,2026/27,nba,401910145,30,Charlotte Hornets,CHA,22,Portland Trail Blazers,POR,Spectrum Center,espn,2026-12-07T13:17:18Z
+12,2026-12-20,00:00,2026/27,nba,401910146,1,Atlanta Hawks,ATL,19,Orlando Magic,ORL,State Farm Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-20,01:00,2026/27,nba,401910147,6,Dallas Mavericks,DAL,4,Chicago Bulls,CHI,American Airlines Center,espn,2026-12-07T13:17:18Z
+12,2026-12-20,02:00,2026/27,nba,401910148,7,Denver Nuggets,DEN,13,Los Angeles Lakers,LAL,Ball Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-20,20:00,2026/27,nba,401910149,17,Brooklyn Nets,BKN,27,Washington Wizards,WSH,Barclays Center,espn,2026-12-07T13:17:18Z
+12,2026-12-20,20:30,2026/27,nba,401910150,28,Toronto Raptors,TOR,10,Houston Rockets,HOU,Scotiabank Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-20,21:00,2026/27,nba,401910151,29,Memphis Grizzlies,MEM,21,Phoenix Suns,PHX,FedExForum,espn,2026-12-07T13:17:18Z
+12,2026-12-20,23:00,2026/27,nba,401910152,5,Cleveland Cavaliers,CLE,26,Utah Jazz,UTAH,Rocket Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-20,23:00,2026/27,nba,401910153,14,Miami Heat,MIA,23,Sacramento Kings,SAC,Kaseya Center,espn,2026-12-07T13:17:18Z
+12,2026-12-21,00:00,2026/27,nba,401910154,1,Atlanta Hawks,ATL,25,Oklahoma City Thunder,OKC,State Farm Arena,espn,2026-12-07T13:17:18Z
+12,2026-12-21,00:00,2026/27,nba,401910155,3,New Orleans Pelicans,NO,24,San Antonio Spurs,SA,Smoothie King Center,espn,2026-12-07T13:17:18Z
+12,2026-12-21,01:00,2026/27,nba,401910156,2,Boston Celtics,BOS,8,Detroit Pistons,DET,TD Garden,espn,2026-12-07T13:17:18Z
+12,2026-12-21,01:00,2026/27,nba,401910157,15,Milwaukee Bucks,MIL,9,Golden State Warriors,GS,Fiserv Forum,espn,2026-12-07T13:17:18Z
+12,2026-12-21,03:00,2026/27,nba,401910158,12,LA Clippers,LAC,11,Indiana Pacers,IND,Intuit Dome,espn,2026-12-07T13:17:18Z

@@ -1,0 +1,31 @@
+gw,date,time_utc,season,comp,game_id,home_id,home,home_abbr,away_id,away,away_abbr,venue,source,updated_at
+16,2026-12-10,17:45,2026/27,euroleague,E2026_155,ULK,Fenerbahce Tarfin Istanbul,FBT,IST,Anadolu Efes Istanbul,EFS,ULKER SPORTS AND EVENT HALL,euroleague,2026-12-07T13:17:18Z
+16,2026-12-10,18:00,2026/27,euroleague,E2026_152,ZAL,Zalgiris Kaunas,ZAL,BAS,Kosner Baskonia Vitoria-Gasteiz,KBA,ZALGIRIO ARENA,euroleague,2026-12-07T13:17:18Z
+16,2026-12-10,18:45,2026/27,euroleague,E2026_151,HTA,Hapoel IBI Tel Aviv,HTA,ASV,LDLC ASVEL Villeurbanne,ASV,ARENA 8888 SOFIA,euroleague,2026-12-07T13:17:18Z
+16,2026-12-10,19:30,2026/27,euroleague,E2026_153,MIL,Armani Olimpia Milan,MIL,MUN,FC Bayern Munich,BAY,UNIPOL FORUM,euroleague,2026-12-07T13:17:18Z
+16,2026-12-10,19:30,2026/27,euroleague,E2026_157,PAM,Valencia Basket,VBC,RED,Crvena Zvezda Meridianbet Belgrade,CZV,ROIG ARENA,euroleague,2026-12-07T13:17:18Z
+16,2026-12-10,19:45,2026/27,euroleague,E2026_154,PRS,Paris Basketball,PBB,MAD,Real Madrid,RMB,ADIDAS ARENA,euroleague,2026-12-07T13:17:18Z
+16,2026-12-11,16:00,2026/27,euroleague,E2026_156,DUB,Dubai Basketball,DUB,BES,Besiktas Fuzul Istanbul,BJK,COCA-COLA ARENA,euroleague,2026-12-07T13:17:18Z
+16,2026-12-11,19:15,2026/27,euroleague,E2026_160,PAN,Panathinaikos AKTOR Athens,PAO,OLY,Olympiacos Piraeus,OLY,TELEKOM CENTER ATHENS,euroleague,2026-12-07T13:17:18Z
+16,2026-12-11,19:30,2026/27,euroleague,E2026_158,VIR,Virtus Bologna,VIR,TEL,Maccabi Rapyd Tel Aviv,MTA,VIRTUS ARENA,euroleague,2026-12-07T13:17:18Z
+16,2026-12-11,19:45,2026/27,euroleague,E2026_159,PAR,Partizan Mozzart Bet Belgrade,PAR,BAR,FC Barcelona,BAR,BELGRADE ARENA,euroleague,2026-12-07T13:17:18Z
+17,2026-12-15,17:00,2026/27,euroleague,E2026_161,TEL,Maccabi Rapyd Tel Aviv,MTA,ZAL,Zalgiris Kaunas,ZAL,SPYROS KYPRIANOU ATHLETIC CENTER,euroleague,2026-12-07T13:17:18Z
+17,2026-12-15,17:15,2026/27,euroleague,E2026_169,IST,Anadolu Efes Istanbul,EFS,PAR,Partizan Mozzart Bet Belgrade,PAR,TURKCELL BASKETBALL DEVELOPMENT CENTER,euroleague,2026-12-07T13:17:18Z
+17,2026-12-15,19:15,2026/27,euroleague,E2026_164,ULK,Fenerbahce Tarfin Istanbul,FBT,HTA,Hapoel IBI Tel Aviv,HTA,BMW PARK,euroleague,2026-12-07T13:17:18Z
+17,2026-12-15,19:30,2026/27,euroleague,E2026_162,PAM,Valencia Basket,VBC,DUB,Dubai Basketball,DUB,ROIG ARENA,euroleague,2026-12-07T13:17:18Z
+17,2026-12-15,19:30,2026/27,euroleague,E2026_163,VIR,Virtus Bologna,VIR,ASV,LDLC ASVEL Villeurbanne,ASV,VIRTUS ARENA,euroleague,2026-12-07T13:17:18Z
+17,2026-12-15,19:45,2026/27,euroleague,E2026_165,PRS,Paris Basketball,PBB,OLY,Olympiacos Piraeus,OLY,ADIDAS ARENA,euroleague,2026-12-07T13:17:18Z
+17,2026-12-15,19:45,2026/27,euroleague,E2026_166,MAD,Real Madrid,RMB,MUN,FC Bayern Munich,BAY,MOVISTAR ARENA,euroleague,2026-12-07T13:17:18Z
+17,2026-12-16,17:00,2026/27,euroleague,E2026_167,BES,Besiktas Fuzul Istanbul,BJK,MIL,Armani Olimpia Milan,MIL,TURKCELL BASKETBALL DEVELOPMENT CENTER,euroleague,2026-12-07T13:17:18Z
+17,2026-12-16,19:15,2026/27,euroleague,E2026_170,PAN,Panathinaikos AKTOR Athens,PAO,RED,Crvena Zvezda Meridianbet Belgrade,CZV,TELEKOM CENTER ATHENS,euroleague,2026-12-07T13:17:18Z
+17,2026-12-16,19:30,2026/27,euroleague,E2026_168,BAS,Kosner Baskonia Vitoria-Gasteiz,KBA,BAR,FC Barcelona,BAR,BUESA ARENA,euroleague,2026-12-07T13:17:18Z
+18,2026-12-17,18:00,2026/27,euroleague,E2026_171,HTA,Hapoel IBI Tel Aviv,HTA,ZAL,Zalgiris Kaunas,ZAL,ARENA 8888 SOFIA,euroleague,2026-12-07T13:17:18Z
+18,2026-12-17,19:00,2026/27,euroleague,E2026_172,ASV,LDLC ASVEL Villeurbanne,ASV,DUB,Dubai Basketball,DUB,ASTROBALLE,euroleague,2026-12-07T13:17:18Z
+18,2026-12-17,19:00,2026/27,euroleague,E2026_173,ULK,Fenerbahce Tarfin Istanbul,FBT,TEL,Maccabi Rapyd Tel Aviv,MTA,BMW PARK,euroleague,2026-12-07T13:17:18Z
+18,2026-12-17,19:45,2026/27,euroleague,E2026_174,MAD,Real Madrid,RMB,PAM,Valencia Basket,VBC,MOVISTAR ARENA,euroleague,2026-12-07T13:17:18Z
+18,2026-12-18,17:30,2026/27,euroleague,E2026_176,IST,Anadolu Efes Istanbul,EFS,MIL,Armani Olimpia Milan,MIL,TURKCELL BASKETBALL DEVELOPMENT CENTER,euroleague,2026-12-07T13:17:18Z
+18,2026-12-18,18:30,2026/27,euroleague,E2026_180,OLY,Olympiacos Piraeus,OLY,PAR,Partizan Mozzart Bet Belgrade,PAR,SUNEL ARENA,euroleague,2026-12-07T13:17:18Z
+18,2026-12-18,19:00,2026/27,euroleague,E2026_179,MUN,FC Bayern Munich,BAY,PAN,Panathinaikos AKTOR Athens,PAO,SAP GARDEN,euroleague,2026-12-07T13:17:18Z
+18,2026-12-18,19:30,2026/27,euroleague,E2026_175,RED,Crvena Zvezda Meridianbet Belgrade,CZV,BES,Besiktas Fuzul Istanbul,BJK,BELGRADE ARENA,euroleague,2026-12-07T13:17:18Z
+18,2026-12-18,19:30,2026/27,euroleague,E2026_177,BAS,Kosner Baskonia Vitoria-Gasteiz,KBA,PRS,Paris Basketball,PBB,BUESA ARENA,euroleague,2026-12-07T13:17:18Z
+18,2026-12-18,19:45,2026/27,euroleague,E2026_178,BAR,FC Barcelona,BAR,VIR,Virtus Bologna,VIR,PALAU BLAUGRANA,euroleague,2026-12-07T13:17:18Z
