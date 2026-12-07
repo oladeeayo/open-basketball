@@ -1,6 +1,15 @@
 {
   "cache_hits": 0,
   "comps": {
+    "eurocup": {
+      "errors": 0,
+      "fixtures_rows": 96,
+      "folder": "EUR_2_eurocup",
+      "games_fetched": 128,
+      "player_rows": 1280,
+      "results_rows": 128,
+      "source": "euroleague"
+    },
     "euroleague": {
       "errors": 0,
       "fixtures_rows": 230,
@@ -39,7 +48,7 @@
     }
   },
   "errors": [],
-  "generated_at": "2026-12-07T13:48:18Z",
-  "requests": 1564,
+  "generated_at": "2026-12-07T14:10:28Z",
+  "requests": 1693,
   "season": "2627"
 }
