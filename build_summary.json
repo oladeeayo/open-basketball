@@ -3,11 +3,11 @@
   "comps": {
     "eurocup": {
       "errors": 0,
-      "fixtures_rows": 90,
+      "fixtures_rows": 80,
       "folder": "EUR_2_eurocup",
-      "games_fetched": 134,
-      "player_rows": 1340,
-      "results_rows": 134,
+      "games_fetched": 144,
+      "player_rows": 1440,
+      "results_rows": 144,
       "source": "euroleague"
     },
     "euroleague": {
@@ -30,20 +30,20 @@
     },
     "nbl": {
       "errors": 0,
-      "fixtures_rows": 81,
+      "fixtures_rows": 80,
       "folder": "AUS_1_nbl",
-      "games_fetched": 98,
-      "player_rows": 2004,
-      "results_rows": 98,
+      "games_fetched": 99,
+      "player_rows": 2022,
+      "results_rows": 99,
       "source": "espn"
     },
     "ncaa": {
       "errors": 0,
-      "fixtures_rows": 1033,
+      "fixtures_rows": 1030,
       "folder": "USA_2_ncaa",
-      "games_fetched": 256,
-      "player_rows": 5722,
-      "results_rows": 256,
+      "games_fetched": 259,
+      "player_rows": 5787,
+      "results_rows": 259,
       "source": "espn"
     },
     "tbf": {
@@ -57,7 +57,7 @@
     }
   },
   "errors": [],
-  "generated_at": "2026-12-09T11:08:35Z",
-  "requests": 1909,
+  "generated_at": "2026-12-10T14:20:01Z",
+  "requests": 1923,
   "season": "2627"
 }
