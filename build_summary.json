@@ -12,38 +12,38 @@
     },
     "euroleague": {
       "errors": 0,
-      "fixtures_rows": 230,
+      "fixtures_rows": 224,
       "folder": "EUR_1_euroleague",
-      "games_fetched": 150,
-      "player_rows": 1500,
-      "results_rows": 150,
+      "games_fetched": 156,
+      "player_rows": 1560,
+      "results_rows": 156,
       "source": "euroleague"
     },
     "nba": {
       "errors": 0,
-      "fixtures_rows": 889,
+      "fixtures_rows": 876,
       "folder": "USA_1_nba",
-      "games_fetched": 409,
-      "player_rows": 9552,
-      "results_rows": 409,
+      "games_fetched": 422,
+      "player_rows": 9838,
+      "results_rows": 422,
       "source": "espn"
     },
     "nbl": {
       "errors": 0,
-      "fixtures_rows": 80,
+      "fixtures_rows": 79,
       "folder": "AUS_1_nbl",
-      "games_fetched": 99,
-      "player_rows": 2022,
-      "results_rows": 99,
+      "games_fetched": 100,
+      "player_rows": 2041,
+      "results_rows": 100,
       "source": "espn"
     },
     "ncaa": {
       "errors": 0,
-      "fixtures_rows": 1030,
+      "fixtures_rows": 1011,
       "folder": "USA_2_ncaa",
-      "games_fetched": 259,
-      "player_rows": 5787,
-      "results_rows": 259,
+      "games_fetched": 278,
+      "player_rows": 6208,
+      "results_rows": 278,
       "source": "espn"
     },
     "tbf": {
@@ -57,7 +57,7 @@
     }
   },
   "errors": [],
-  "generated_at": "2026-12-10T14:20:01Z",
-  "requests": 1923,
+  "generated_at": "2026-12-11T14:55:51Z",
+  "requests": 1962,
   "season": "2627"
 }
