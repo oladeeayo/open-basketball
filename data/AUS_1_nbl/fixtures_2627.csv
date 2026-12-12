@@ -1,80 +1,78 @@
 gw,date,time_utc,season,comp,game_id,home_id,home,home_abbr,away_id,away,away_abbr,venue,source,updated_at
-15,2026-12-12,06:30,2026/27,nbl,401875322,3,Cairns Taipans,CNS,2,Brisbane Bullets,BRI,,espn,2026-12-11T14:55:51Z
-15,2026-12-12,08:30,2026/27,nbl,401875316,5,Melbourne United,MEL,10,Tasmania JackJumpers,TAS,,espn,2026-12-11T14:55:51Z
-15,2026-12-13,04:00,2026/27,nbl,401875332,1,Adelaide 36ers,ADL,9,Sydney Kings,SYD,,espn,2026-12-11T14:55:51Z
-15,2026-12-13,06:00,2026/27,nbl,401875324,8,South East Melbourne Phoenix,PNX,7,Perth Wildcats,PER,,espn,2026-12-11T14:55:51Z
-16,2026-12-16,10:30,2026/27,nbl,401875318,7,Perth Wildcats,PER,5,Melbourne United,MEL,,espn,2026-12-11T14:55:51Z
-16,2026-12-17,08:30,2026/27,nbl,401875317,9,Sydney Kings,SYD,3,Cairns Taipans,CNS,,espn,2026-12-11T14:55:51Z
-16,2026-12-18,06:30,2026/27,nbl,401875330,6,New Zealand Breakers,NZL,10,Tasmania JackJumpers,TAS,,espn,2026-12-11T14:55:51Z
-16,2026-12-19,06:30,2026/27,nbl,401875329,1,Adelaide 36ers,ADL,2,Brisbane Bullets,BRI,,espn,2026-12-11T14:55:51Z
-16,2026-12-19,09:00,2026/27,nbl,401875341,8,South East Melbourne Phoenix,PNX,9,Sydney Kings,SYD,,espn,2026-12-11T14:55:51Z
-16,2026-12-20,04:00,2026/27,nbl,401875334,4,Illawarra Hawks,HWK,5,Melbourne United,MEL,,espn,2026-12-11T14:55:51Z
-16,2026-12-20,06:00,2026/27,nbl,401875327,3,Cairns Taipans,CNS,7,Perth Wildcats,PER,,espn,2026-12-11T14:55:51Z
-16,2026-12-21,08:30,2026/27,nbl,401875319,10,Tasmania JackJumpers,TAS,1,Adelaide 36ers,ADL,,espn,2026-12-11T14:55:51Z
-17,2026-12-22,06:30,2026/27,nbl,401875331,6,New Zealand Breakers,NZL,2,Brisbane Bullets,BRI,,espn,2026-12-11T14:55:51Z
-17,2026-12-23,09:00,2026/27,nbl,401875320,5,Melbourne United,MEL,3,Cairns Taipans,CNS,,espn,2026-12-11T14:55:51Z
-17,2026-12-24,08:00,2026/27,nbl,401875347,1,Adelaide 36ers,ADL,7,Perth Wildcats,PER,,espn,2026-12-11T14:55:51Z
-17,2026-12-25,08:30,2026/27,nbl,401875333,9,Sydney Kings,SYD,4,Illawarra Hawks,HWK,,espn,2026-12-11T14:55:51Z
-17,2026-12-26,08:30,2026/27,nbl,401875342,10,Tasmania JackJumpers,TAS,8,South East Melbourne Phoenix,PNX,,espn,2026-12-11T14:55:51Z
-17,2026-12-27,04:00,2026/27,nbl,401875337,4,Illawarra Hawks,HWK,6,New Zealand Breakers,NZL,,espn,2026-12-11T14:55:51Z
-17,2026-12-27,06:00,2026/27,nbl,401875383,2,Brisbane Bullets,BRI,3,Cairns Taipans,CNS,,espn,2026-12-11T14:55:51Z
-18,2026-12-29,08:30,2026/27,nbl,401875343,9,Sydney Kings,SYD,5,Melbourne United,MEL,,espn,2026-12-11T14:55:51Z
-18,2026-12-30,08:30,2026/27,nbl,401875335,2,Brisbane Bullets,BRI,1,Adelaide 36ers,ADL,,espn,2026-12-11T14:55:51Z
-18,2026-12-31,06:30,2026/27,nbl,401875336,4,Illawarra Hawks,HWK,8,South East Melbourne Phoenix,PNX,,espn,2026-12-11T14:55:51Z
-18,2026-12-31,08:30,2026/27,nbl,401875344,3,Cairns Taipans,CNS,6,New Zealand Breakers,NZL,,espn,2026-12-11T14:55:51Z
-18,2027-01-01,08:30,2026/27,nbl,401875371,10,Tasmania JackJumpers,TAS,7,Perth Wildcats,PER,,espn,2026-12-11T14:55:51Z
-18,2027-01-02,06:30,2026/27,nbl,401875382,4,Illawarra Hawks,HWK,3,Cairns Taipans,CNS,,espn,2026-12-11T14:55:51Z
-18,2027-01-02,08:30,2026/27,nbl,401875345,1,Adelaide 36ers,ADL,8,South East Melbourne Phoenix,PNX,,espn,2026-12-11T14:55:51Z
-18,2027-01-03,04:00,2026/27,nbl,401875353,6,New Zealand Breakers,NZL,7,Perth Wildcats,PER,,espn,2026-12-11T14:55:51Z
-18,2027-01-03,06:00,2026/27,nbl,401875355,2,Brisbane Bullets,BRI,5,Melbourne United,MEL,,espn,2026-12-11T14:55:51Z
-18,2027-01-04,08:30,2026/27,nbl,401875352,9,Sydney Kings,SYD,10,Tasmania JackJumpers,TAS,,espn,2026-12-11T14:55:51Z
-19,2027-01-06,06:30,2026/27,nbl,401875354,8,South East Melbourne Phoenix,PNX,10,Tasmania JackJumpers,TAS,,espn,2026-12-11T14:55:51Z
-19,2027-01-06,08:30,2026/27,nbl,401875358,4,Illawarra Hawks,HWK,7,Perth Wildcats,PER,,espn,2026-12-11T14:55:51Z
-19,2027-01-07,08:30,2026/27,nbl,401875357,5,Melbourne United,MEL,1,Adelaide 36ers,ADL,,espn,2026-12-11T14:55:51Z
-19,2027-01-08,06:30,2026/27,nbl,401875360,6,New Zealand Breakers,NZL,4,Illawarra Hawks,HWK,,espn,2026-12-11T14:55:51Z
-19,2027-01-08,08:30,2026/27,nbl,401875359,2,Brisbane Bullets,BRI,9,Sydney Kings,SYD,,espn,2026-12-11T14:55:51Z
-19,2027-01-09,06:30,2026/27,nbl,401875361,3,Cairns Taipans,CNS,10,Tasmania JackJumpers,TAS,,espn,2026-12-11T14:55:51Z
-19,2027-01-09,08:30,2026/27,nbl,401875348,1,Adelaide 36ers,ADL,7,Perth Wildcats,PER,,espn,2026-12-11T14:55:51Z
-19,2027-01-10,04:00,2026/27,nbl,401875364,8,South East Melbourne Phoenix,PNX,6,New Zealand Breakers,NZL,,espn,2026-12-11T14:55:51Z
-19,2027-01-10,06:00,2026/27,nbl,401875362,9,Sydney Kings,SYD,5,Melbourne United,MEL,,espn,2026-12-11T14:55:51Z
-20,2027-01-13,10:30,2026/27,nbl,401875394,5,Melbourne United,MEL,3,Cairns Taipans,CNS,,espn,2026-12-11T14:55:51Z
-20,2027-01-14,10:30,2026/27,nbl,401875369,9,Sydney Kings,SYD,8,South East Melbourne Phoenix,PNX,,espn,2026-12-11T14:55:51Z
-20,2027-01-15,10:30,2026/27,nbl,401875397,7,Perth Wildcats,PER,6,New Zealand Breakers,NZL,,espn,2026-12-11T14:55:51Z
-20,2027-01-16,10:30,2026/27,nbl,401875395,10,Tasmania JackJumpers,TAS,1,Adelaide 36ers,ADL,,espn,2026-12-11T14:55:51Z
-20,2027-01-17,06:00,2026/27,nbl,401875363,2,Brisbane Bullets,BRI,4,Illawarra Hawks,HWK,,espn,2026-12-11T14:55:51Z
-21,2027-01-20,06:30,2026/27,nbl,401875396,5,Melbourne United,MEL,10,Tasmania JackJumpers,TAS,,espn,2026-12-11T14:55:51Z
-21,2027-01-20,08:30,2026/27,nbl,401875350,4,Illawarra Hawks,HWK,6,New Zealand Breakers,NZL,,espn,2026-12-11T14:55:51Z
-21,2027-01-21,08:30,2026/27,nbl,401875400,8,South East Melbourne Phoenix,PNX,1,Adelaide 36ers,ADL,,espn,2026-12-11T14:55:51Z
-21,2027-01-22,08:30,2026/27,nbl,401875367,10,Tasmania JackJumpers,TAS,3,Cairns Taipans,CNS,,espn,2026-12-11T14:55:51Z
-21,2027-01-22,10:30,2026/27,nbl,401875402,7,Perth Wildcats,PER,9,Sydney Kings,SYD,,espn,2026-12-11T14:55:51Z
-21,2027-01-23,06:30,2026/27,nbl,401875366,1,Adelaide 36ers,ADL,4,Illawarra Hawks,HWK,,espn,2026-12-11T14:55:51Z
-21,2027-01-23,08:30,2026/27,nbl,401875384,2,Brisbane Bullets,BRI,5,Melbourne United,MEL,,espn,2026-12-11T14:55:51Z
-21,2027-01-24,04:00,2026/27,nbl,401875368,6,New Zealand Breakers,NZL,3,Cairns Taipans,CNS,,espn,2026-12-11T14:55:51Z
-21,2027-01-24,06:00,2026/27,nbl,401875349,8,South East Melbourne Phoenix,PNX,7,Perth Wildcats,PER,,espn,2026-12-11T14:55:51Z
-21,2027-01-25,08:30,2026/27,nbl,401875398,9,Sydney Kings,SYD,2,Brisbane Bullets,BRI,,espn,2026-12-11T14:55:51Z
-22,2027-01-27,06:30,2026/27,nbl,401875365,10,Tasmania JackJumpers,TAS,4,Illawarra Hawks,HWK,,espn,2026-12-11T14:55:51Z
-22,2027-01-27,08:30,2026/27,nbl,401875370,3,Cairns Taipans,CNS,9,Sydney Kings,SYD,,espn,2026-12-11T14:55:51Z
-22,2027-01-28,08:30,2026/27,nbl,401875375,2,Brisbane Bullets,BRI,8,South East Melbourne Phoenix,PNX,,espn,2026-12-11T14:55:51Z
-22,2027-01-28,10:30,2026/27,nbl,401875399,7,Perth Wildcats,PER,1,Adelaide 36ers,ADL,,espn,2026-12-11T14:55:51Z
-22,2027-01-29,06:30,2026/27,nbl,401875373,6,New Zealand Breakers,NZL,5,Melbourne United,MEL,,espn,2026-12-11T14:55:51Z
-22,2027-01-30,06:30,2026/27,nbl,401875381,4,Illawarra Hawks,HWK,7,Perth Wildcats,PER,,espn,2026-12-11T14:55:51Z
-22,2027-01-30,08:30,2026/27,nbl,401875372,1,Adelaide 36ers,ADL,9,Sydney Kings,SYD,,espn,2026-12-11T14:55:51Z
-22,2027-01-31,06:00,2026/27,nbl,401875376,3,Cairns Taipans,CNS,8,South East Melbourne Phoenix,PNX,,espn,2026-12-11T14:55:51Z
-22,2027-01-31,08:30,2026/27,nbl,401875374,10,Tasmania JackJumpers,TAS,2,Brisbane Bullets,BRI,,espn,2026-12-11T14:55:51Z
-23,2027-02-04,06:30,2026/27,nbl,401875390,6,New Zealand Breakers,NZL,8,South East Melbourne Phoenix,PNX,,espn,2026-12-11T14:55:51Z
-23,2027-02-04,08:30,2026/27,nbl,401875385,4,Illawarra Hawks,HWK,2,Brisbane Bullets,BRI,,espn,2026-12-11T14:55:51Z
-23,2027-02-05,08:30,2026/27,nbl,401875386,10,Tasmania JackJumpers,TAS,5,Melbourne United,MEL,,espn,2026-12-11T14:55:51Z
-23,2027-02-05,10:30,2026/27,nbl,401875380,7,Perth Wildcats,PER,3,Cairns Taipans,CNS,,espn,2026-12-11T14:55:51Z
-23,2027-02-06,06:30,2026/27,nbl,401875403,2,Brisbane Bullets,BRI,1,Adelaide 36ers,ADL,,espn,2026-12-11T14:55:51Z
-23,2027-02-06,08:30,2026/27,nbl,401875392,8,South East Melbourne Phoenix,PNX,9,Sydney Kings,SYD,,espn,2026-12-11T14:55:51Z
-23,2027-02-07,04:00,2026/27,nbl,401875378,6,New Zealand Breakers,NZL,10,Tasmania JackJumpers,TAS,,espn,2026-12-11T14:55:51Z
-23,2027-02-07,06:00,2026/27,nbl,401875389,5,Melbourne United,MEL,7,Perth Wildcats,PER,,espn,2026-12-11T14:55:51Z
-24,2027-02-10,08:30,2026/27,nbl,401875388,10,Tasmania JackJumpers,TAS,7,Perth Wildcats,PER,,espn,2026-12-11T14:55:51Z
-24,2027-02-11,06:30,2026/27,nbl,401875379,6,New Zealand Breakers,NZL,9,Sydney Kings,SYD,,espn,2026-12-11T14:55:51Z
-24,2027-02-11,08:30,2026/27,nbl,401875377,5,Melbourne United,MEL,8,South East Melbourne Phoenix,PNX,,espn,2026-12-11T14:55:51Z
-24,2027-02-12,08:30,2026/27,nbl,401875387,3,Cairns Taipans,CNS,1,Adelaide 36ers,ADL,,espn,2026-12-11T14:55:51Z
-24,2027-02-12,10:30,2026/27,nbl,401875407,7,Perth Wildcats,PER,2,Brisbane Bullets,BRI,,espn,2026-12-11T14:55:51Z
-24,2027-02-13,06:30,2026/27,nbl,401875391,5,Melbourne United,MEL,4,Illawarra Hawks,HWK,,espn,2026-12-11T14:55:51Z
-24,2027-02-13,08:30,2026/27,nbl,401875408,9,Sydney Kings,SYD,10,Tasmania JackJumpers,TAS,,espn,2026-12-11T14:55:51Z
-24,2027-02-14,04:00,2026/27,nbl,401875401,1,Adelaide 36ers,ADL,6,New Zealand Breakers,NZL,,espn,2026-12-11T14:55:51Z
-24,2027-02-14,06:00,2026/27,nbl,401875393,8,South East Melbourne Phoenix,PNX,2,Brisbane Bullets,BRI,,espn,2026-12-11T14:55:51Z
+15,2026-12-13,04:00,2026/27,nbl,401875332,1,Adelaide 36ers,ADL,9,Sydney Kings,SYD,,espn,2026-12-12T14:42:27Z
+15,2026-12-13,06:00,2026/27,nbl,401875324,8,South East Melbourne Phoenix,PNX,7,Perth Wildcats,PER,,espn,2026-12-12T14:42:27Z
+16,2026-12-16,10:30,2026/27,nbl,401875318,7,Perth Wildcats,PER,5,Melbourne United,MEL,,espn,2026-12-12T14:42:27Z
+16,2026-12-17,08:30,2026/27,nbl,401875317,9,Sydney Kings,SYD,3,Cairns Taipans,CNS,,espn,2026-12-12T14:42:27Z
+16,2026-12-18,06:30,2026/27,nbl,401875330,6,New Zealand Breakers,NZL,10,Tasmania JackJumpers,TAS,,espn,2026-12-12T14:42:27Z
+16,2026-12-19,06:30,2026/27,nbl,401875329,1,Adelaide 36ers,ADL,2,Brisbane Bullets,BRI,,espn,2026-12-12T14:42:27Z
+16,2026-12-19,09:00,2026/27,nbl,401875341,8,South East Melbourne Phoenix,PNX,9,Sydney Kings,SYD,,espn,2026-12-12T14:42:27Z
+16,2026-12-20,04:00,2026/27,nbl,401875334,4,Illawarra Hawks,HWK,5,Melbourne United,MEL,,espn,2026-12-12T14:42:27Z
+16,2026-12-20,06:00,2026/27,nbl,401875327,3,Cairns Taipans,CNS,7,Perth Wildcats,PER,,espn,2026-12-12T14:42:27Z
+16,2026-12-21,08:30,2026/27,nbl,401875319,10,Tasmania JackJumpers,TAS,1,Adelaide 36ers,ADL,,espn,2026-12-12T14:42:27Z
+17,2026-12-22,06:30,2026/27,nbl,401875331,6,New Zealand Breakers,NZL,2,Brisbane Bullets,BRI,,espn,2026-12-12T14:42:27Z
+17,2026-12-23,09:00,2026/27,nbl,401875320,5,Melbourne United,MEL,3,Cairns Taipans,CNS,,espn,2026-12-12T14:42:27Z
+17,2026-12-24,08:00,2026/27,nbl,401875347,1,Adelaide 36ers,ADL,7,Perth Wildcats,PER,,espn,2026-12-12T14:42:27Z
+17,2026-12-25,08:30,2026/27,nbl,401875333,9,Sydney Kings,SYD,4,Illawarra Hawks,HWK,,espn,2026-12-12T14:42:27Z
+17,2026-12-26,08:30,2026/27,nbl,401875342,10,Tasmania JackJumpers,TAS,8,South East Melbourne Phoenix,PNX,,espn,2026-12-12T14:42:27Z
+17,2026-12-27,04:00,2026/27,nbl,401875337,4,Illawarra Hawks,HWK,6,New Zealand Breakers,NZL,,espn,2026-12-12T14:42:27Z
+17,2026-12-27,06:00,2026/27,nbl,401875383,2,Brisbane Bullets,BRI,3,Cairns Taipans,CNS,,espn,2026-12-12T14:42:27Z
+18,2026-12-29,08:30,2026/27,nbl,401875343,9,Sydney Kings,SYD,5,Melbourne United,MEL,,espn,2026-12-12T14:42:27Z
+18,2026-12-30,08:30,2026/27,nbl,401875335,2,Brisbane Bullets,BRI,1,Adelaide 36ers,ADL,,espn,2026-12-12T14:42:27Z
+18,2026-12-31,06:30,2026/27,nbl,401875336,4,Illawarra Hawks,HWK,8,South East Melbourne Phoenix,PNX,,espn,2026-12-12T14:42:27Z
+18,2026-12-31,08:30,2026/27,nbl,401875344,3,Cairns Taipans,CNS,6,New Zealand Breakers,NZL,,espn,2026-12-12T14:42:27Z
+18,2027-01-01,08:30,2026/27,nbl,401875371,10,Tasmania JackJumpers,TAS,7,Perth Wildcats,PER,,espn,2026-12-12T14:42:27Z
+18,2027-01-02,06:30,2026/27,nbl,401875382,4,Illawarra Hawks,HWK,3,Cairns Taipans,CNS,,espn,2026-12-12T14:42:27Z
+18,2027-01-02,08:30,2026/27,nbl,401875345,1,Adelaide 36ers,ADL,8,South East Melbourne Phoenix,PNX,,espn,2026-12-12T14:42:27Z
+18,2027-01-03,04:00,2026/27,nbl,401875353,6,New Zealand Breakers,NZL,7,Perth Wildcats,PER,,espn,2026-12-12T14:42:27Z
+18,2027-01-03,06:00,2026/27,nbl,401875355,2,Brisbane Bullets,BRI,5,Melbourne United,MEL,,espn,2026-12-12T14:42:27Z
+18,2027-01-04,08:30,2026/27,nbl,401875352,9,Sydney Kings,SYD,10,Tasmania JackJumpers,TAS,,espn,2026-12-12T14:42:27Z
+19,2027-01-06,06:30,2026/27,nbl,401875354,8,South East Melbourne Phoenix,PNX,10,Tasmania JackJumpers,TAS,,espn,2026-12-12T14:42:27Z
+19,2027-01-06,08:30,2026/27,nbl,401875358,4,Illawarra Hawks,HWK,7,Perth Wildcats,PER,,espn,2026-12-12T14:42:27Z
+19,2027-01-07,08:30,2026/27,nbl,401875357,5,Melbourne United,MEL,1,Adelaide 36ers,ADL,,espn,2026-12-12T14:42:27Z
+19,2027-01-08,06:30,2026/27,nbl,401875360,6,New Zealand Breakers,NZL,4,Illawarra Hawks,HWK,,espn,2026-12-12T14:42:27Z
+19,2027-01-08,08:30,2026/27,nbl,401875359,2,Brisbane Bullets,BRI,9,Sydney Kings,SYD,,espn,2026-12-12T14:42:27Z
+19,2027-01-09,06:30,2026/27,nbl,401875361,3,Cairns Taipans,CNS,10,Tasmania JackJumpers,TAS,,espn,2026-12-12T14:42:27Z
+19,2027-01-09,08:30,2026/27,nbl,401875348,1,Adelaide 36ers,ADL,7,Perth Wildcats,PER,,espn,2026-12-12T14:42:27Z
+19,2027-01-10,04:00,2026/27,nbl,401875364,8,South East Melbourne Phoenix,PNX,6,New Zealand Breakers,NZL,,espn,2026-12-12T14:42:27Z
+19,2027-01-10,06:00,2026/27,nbl,401875362,9,Sydney Kings,SYD,5,Melbourne United,MEL,,espn,2026-12-12T14:42:27Z
+20,2027-01-13,10:30,2026/27,nbl,401875394,5,Melbourne United,MEL,3,Cairns Taipans,CNS,,espn,2026-12-12T14:42:27Z
+20,2027-01-14,10:30,2026/27,nbl,401875369,9,Sydney Kings,SYD,8,South East Melbourne Phoenix,PNX,,espn,2026-12-12T14:42:27Z
+20,2027-01-15,10:30,2026/27,nbl,401875397,7,Perth Wildcats,PER,6,New Zealand Breakers,NZL,,espn,2026-12-12T14:42:27Z
+20,2027-01-16,10:30,2026/27,nbl,401875395,10,Tasmania JackJumpers,TAS,1,Adelaide 36ers,ADL,,espn,2026-12-12T14:42:27Z
+20,2027-01-17,06:00,2026/27,nbl,401875363,2,Brisbane Bullets,BRI,4,Illawarra Hawks,HWK,,espn,2026-12-12T14:42:27Z
+21,2027-01-20,06:30,2026/27,nbl,401875396,5,Melbourne United,MEL,10,Tasmania JackJumpers,TAS,,espn,2026-12-12T14:42:27Z
+21,2027-01-20,08:30,2026/27,nbl,401875350,4,Illawarra Hawks,HWK,6,New Zealand Breakers,NZL,,espn,2026-12-12T14:42:27Z
+21,2027-01-21,08:30,2026/27,nbl,401875400,8,South East Melbourne Phoenix,PNX,1,Adelaide 36ers,ADL,,espn,2026-12-12T14:42:27Z
+21,2027-01-22,08:30,2026/27,nbl,401875367,10,Tasmania JackJumpers,TAS,3,Cairns Taipans,CNS,,espn,2026-12-12T14:42:27Z
+21,2027-01-22,10:30,2026/27,nbl,401875402,7,Perth Wildcats,PER,9,Sydney Kings,SYD,,espn,2026-12-12T14:42:27Z
+21,2027-01-23,06:30,2026/27,nbl,401875366,1,Adelaide 36ers,ADL,4,Illawarra Hawks,HWK,,espn,2026-12-12T14:42:27Z
+21,2027-01-23,08:30,2026/27,nbl,401875384,2,Brisbane Bullets,BRI,5,Melbourne United,MEL,,espn,2026-12-12T14:42:27Z
+21,2027-01-24,04:00,2026/27,nbl,401875368,6,New Zealand Breakers,NZL,3,Cairns Taipans,CNS,,espn,2026-12-12T14:42:27Z
+21,2027-01-24,06:00,2026/27,nbl,401875349,8,South East Melbourne Phoenix,PNX,7,Perth Wildcats,PER,,espn,2026-12-12T14:42:27Z
+21,2027-01-25,08:30,2026/27,nbl,401875398,9,Sydney Kings,SYD,2,Brisbane Bullets,BRI,,espn,2026-12-12T14:42:27Z
+22,2027-01-27,06:30,2026/27,nbl,401875365,10,Tasmania JackJumpers,TAS,4,Illawarra Hawks,HWK,,espn,2026-12-12T14:42:27Z
+22,2027-01-27,08:30,2026/27,nbl,401875370,3,Cairns Taipans,CNS,9,Sydney Kings,SYD,,espn,2026-12-12T14:42:27Z
+22,2027-01-28,08:30,2026/27,nbl,401875375,2,Brisbane Bullets,BRI,8,South East Melbourne Phoenix,PNX,,espn,2026-12-12T14:42:27Z
+22,2027-01-28,10:30,2026/27,nbl,401875399,7,Perth Wildcats,PER,1,Adelaide 36ers,ADL,,espn,2026-12-12T14:42:27Z
+22,2027-01-29,06:30,2026/27,nbl,401875373,6,New Zealand Breakers,NZL,5,Melbourne United,MEL,,espn,2026-12-12T14:42:27Z
+22,2027-01-30,06:30,2026/27,nbl,401875381,4,Illawarra Hawks,HWK,7,Perth Wildcats,PER,,espn,2026-12-12T14:42:27Z
+22,2027-01-30,08:30,2026/27,nbl,401875372,1,Adelaide 36ers,ADL,9,Sydney Kings,SYD,,espn,2026-12-12T14:42:27Z
+22,2027-01-31,06:00,2026/27,nbl,401875376,3,Cairns Taipans,CNS,8,South East Melbourne Phoenix,PNX,,espn,2026-12-12T14:42:27Z
+22,2027-01-31,08:30,2026/27,nbl,401875374,10,Tasmania JackJumpers,TAS,2,Brisbane Bullets,BRI,,espn,2026-12-12T14:42:27Z
+23,2027-02-04,06:30,2026/27,nbl,401875390,6,New Zealand Breakers,NZL,8,South East Melbourne Phoenix,PNX,,espn,2026-12-12T14:42:27Z
+23,2027-02-04,08:30,2026/27,nbl,401875385,4,Illawarra Hawks,HWK,2,Brisbane Bullets,BRI,,espn,2026-12-12T14:42:27Z
+23,2027-02-05,08:30,2026/27,nbl,401875386,10,Tasmania JackJumpers,TAS,5,Melbourne United,MEL,,espn,2026-12-12T14:42:27Z
+23,2027-02-05,10:30,2026/27,nbl,401875380,7,Perth Wildcats,PER,3,Cairns Taipans,CNS,,espn,2026-12-12T14:42:27Z
+23,2027-02-06,06:30,2026/27,nbl,401875403,2,Brisbane Bullets,BRI,1,Adelaide 36ers,ADL,,espn,2026-12-12T14:42:27Z
+23,2027-02-06,08:30,2026/27,nbl,401875392,8,South East Melbourne Phoenix,PNX,9,Sydney Kings,SYD,,espn,2026-12-12T14:42:27Z
+23,2027-02-07,04:00,2026/27,nbl,401875378,6,New Zealand Breakers,NZL,10,Tasmania JackJumpers,TAS,,espn,2026-12-12T14:42:27Z
+23,2027-02-07,06:00,2026/27,nbl,401875389,5,Melbourne United,MEL,7,Perth Wildcats,PER,,espn,2026-12-12T14:42:27Z
+24,2027-02-10,08:30,2026/27,nbl,401875388,10,Tasmania JackJumpers,TAS,7,Perth Wildcats,PER,,espn,2026-12-12T14:42:27Z
+24,2027-02-11,06:30,2026/27,nbl,401875379,6,New Zealand Breakers,NZL,9,Sydney Kings,SYD,,espn,2026-12-12T14:42:27Z
+24,2027-02-11,08:30,2026/27,nbl,401875377,5,Melbourne United,MEL,8,South East Melbourne Phoenix,PNX,,espn,2026-12-12T14:42:27Z
+24,2027-02-12,08:30,2026/27,nbl,401875387,3,Cairns Taipans,CNS,1,Adelaide 36ers,ADL,,espn,2026-12-12T14:42:27Z
+24,2027-02-12,10:30,2026/27,nbl,401875407,7,Perth Wildcats,PER,2,Brisbane Bullets,BRI,,espn,2026-12-12T14:42:27Z
+24,2027-02-13,06:30,2026/27,nbl,401875391,5,Melbourne United,MEL,4,Illawarra Hawks,HWK,,espn,2026-12-12T14:42:27Z
+24,2027-02-13,08:30,2026/27,nbl,401875408,9,Sydney Kings,SYD,10,Tasmania JackJumpers,TAS,,espn,2026-12-12T14:42:27Z
+24,2027-02-14,04:00,2026/27,nbl,401875401,1,Adelaide 36ers,ADL,6,New Zealand Breakers,NZL,,espn,2026-12-12T14:42:27Z
+24,2027-02-14,06:00,2026/27,nbl,401875393,8,South East Melbourne Phoenix,PNX,2,Brisbane Bullets,BRI,,espn,2026-12-12T14:42:27Z
