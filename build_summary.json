@@ -21,43 +21,45 @@
     },
     "nba": {
       "errors": 0,
-      "fixtures_rows": 867,
+      "fixtures_rows": 861,
       "folder": "USA_1_nba",
-      "games_fetched": 431,
-      "player_rows": 10037,
-      "results_rows": 431,
+      "games_fetched": 437,
+      "player_rows": 10166,
+      "results_rows": 437,
       "source": "espn"
     },
     "nbl": {
       "errors": 0,
-      "fixtures_rows": 76,
+      "fixtures_rows": 75,
       "folder": "AUS_1_nbl",
-      "games_fetched": 103,
-      "player_rows": 2107,
-      "results_rows": 103,
+      "games_fetched": 104,
+      "player_rows": 2126,
+      "results_rows": 104,
       "source": "espn"
     },
     "ncaa": {
       "errors": 0,
-      "fixtures_rows": 997,
+      "fixtures_rows": 993,
       "folder": "USA_2_ncaa",
-      "games_fetched": 293,
-      "player_rows": 6534,
-      "results_rows": 293,
+      "games_fetched": 297,
+      "player_rows": 6617,
+      "results_rows": 297,
       "source": "espn"
     },
     "tbf": {
       "errors": 0,
-      "fixtures_rows": 154,
+      "fixtures_rows": 0,
       "folder": "TUR_1_tbf",
-      "games_fetched": 86,
-      "player_rows": 2060,
-      "results_rows": 86,
+      "games_fetched": 0,
+      "player_rows": 0,
+      "results_rows": 0,
       "source": "tbf"
     }
   },
-  "errors": [],
-  "generated_at": "2026-12-13T13:15:57Z",
-  "requests": 2005,
+  "errors": [
+    "tbf weeks: HTTP 403 https://miniappapi.tbf.org.tr/webapi-service/api/League/get-league-weeks?seasonId=174&leagueId=22214"
+  ],
+  "generated_at": "2026-12-14T13:54:47Z",
+  "requests": 1816,
   "season": "2627"
 }
