@@ -3,29 +3,29 @@
   "comps": {
     "eurocup": {
       "errors": 0,
-      "fixtures_rows": 80,
+      "fixtures_rows": 79,
       "folder": "EUR_2_eurocup",
-      "games_fetched": 144,
-      "player_rows": 1440,
-      "results_rows": 144,
+      "games_fetched": 145,
+      "player_rows": 1450,
+      "results_rows": 145,
       "source": "euroleague"
     },
     "euroleague": {
       "errors": 0,
-      "fixtures_rows": 220,
+      "fixtures_rows": 219,
       "folder": "EUR_1_euroleague",
-      "games_fetched": 160,
-      "player_rows": 1600,
-      "results_rows": 160,
+      "games_fetched": 161,
+      "player_rows": 1610,
+      "results_rows": 161,
       "source": "euroleague"
     },
     "nba": {
       "errors": 0,
-      "fixtures_rows": 861,
+      "fixtures_rows": 850,
       "folder": "USA_1_nba",
-      "games_fetched": 437,
-      "player_rows": 10166,
-      "results_rows": 437,
+      "games_fetched": 448,
+      "player_rows": 10410,
+      "results_rows": 448,
       "source": "espn"
     },
     "nbl": {
@@ -39,11 +39,11 @@
     },
     "ncaa": {
       "errors": 0,
-      "fixtures_rows": 993,
+      "fixtures_rows": 971,
       "folder": "USA_2_ncaa",
-      "games_fetched": 297,
-      "player_rows": 6617,
-      "results_rows": 297,
+      "games_fetched": 313,
+      "player_rows": 6997,
+      "results_rows": 313,
       "source": "espn"
     },
     "tbf": {
@@ -59,7 +59,7 @@
   "errors": [
     "tbf weeks: HTTP 403 https://miniappapi.tbf.org.tr/webapi-service/api/League/get-league-weeks?seasonId=174&leagueId=22214"
   ],
-  "generated_at": "2026-12-14T13:54:47Z",
-  "requests": 1816,
+  "generated_at": "2026-12-15T19:28:27Z",
+  "requests": 1845,
   "season": "2627"
 }
